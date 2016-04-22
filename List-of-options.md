@@ -24,4 +24,5 @@
 22. excludeJsFonts - skip font detection with CSS "side channel"
 23. excludeFlashFonts - skip font detection with Flash (disabled by default)
 24. excludePlugins - skip plugin enumeration/detection
-25. excludeTouchSupport - skip touch screen specific info fingerprinting
+25. excludeIEPlugins - skip IE plugin enumeration/detection
+26. excludeTouchSupport - skip touch screen specific info fingerprinting
