@@ -6,6 +6,7 @@
 4. excludeLanguage - browser language (https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language)
 5. excludeColorDepth - color depth (https://developer.mozilla.org/en-US/docs/Web/API/Screen/colorDepth)
 6. excludeScreenResolution - screen resolution
+1. excludeAvailableScreenResolution
 7. excludeTimezoneOffset - user time zone
 8. excludeSessionStorage - user browser support of session storage
 9. excludeIndexedDB - user browser support of IndexedDB
