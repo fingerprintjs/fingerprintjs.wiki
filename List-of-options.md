@@ -2,6 +2,7 @@
 
 1. swfContainerId - specifies the dom element ID to be used for swf embedding
 2. swfPath - specifies the path to the FontList.swf
+3. userDefinedFonts - specifies an array of user-defined fonts to increase font fingerprint entropy
 3. excludeUserAgent - user agent should not take part in FP calculation (https://developer.mozilla.org/en-US/docs/Web/API/NavigatorID/userAgent)
 4. excludeLanguage - browser language (https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language)
 5. excludeColorDepth - color depth (https://developer.mozilla.org/en-US/docs/Web/API/Screen/colorDepth)
