@@ -29,3 +29,4 @@
 25. excludeIEPlugins - skip IE plugin enumeration/detection
 26. excludeTouchSupport - skip touch screen specific info fingerprinting
 27. excludePixelRatio - skip device pixel ratio
+28. excludeHardwareConcurrency - skip hardware concurrency
