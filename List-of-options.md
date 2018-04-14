@@ -31,3 +31,4 @@
 27. excludePixelRatio - skip device pixel ratio
 28. excludeHardwareConcurrency - skip hardware concurrency
 29. excludeWebGLVendorAndRenderer - skip detection of the graphic driver via WebGL API
+30. excludeDeviceMemory - skip device memory detection
