@@ -30,3 +30,4 @@
 26. excludeTouchSupport - skip touch screen specific info fingerprinting
 27. excludePixelRatio - skip device pixel ratio
 28. excludeHardwareConcurrency - skip hardware concurrency
+29. excludeWebGLVendorAndRenderer - skip detection of the graphic driver via WebGL API
