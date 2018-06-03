@@ -51,38 +51,38 @@ Specifies an array of user-defined fonts to increase font fingerprint entropy
 ## `excludeUserAgent`
 User agent should not take part in FP calculation (https://developer.mozilla.org/en-US/docs/Web/API/NavigatorID/userAgent)
 
-## excludeLanguage
+## excludeLanguage`
 Exclude browser language (https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language)
     
-## excludeColorDepth
+## excludeColorDepth`
 
 Exclude color depth (https://developer.mozilla.org/en-US/docs/Web/API/Screen/colorDepth)
 
-## `excludeScreenResolution
+## `excludeScreenResolution`
 Exclude screen resolution
 
-## `excludeAvailableScreenResolution
+## `excludeAvailableScreenResolution`
 Exclude available screen resolution
 
-## `excludeTimezoneOffset
+## `excludeTimezoneOffset`
 Excluse user time zone offset
 
-## `excludeSessionStorage
+## `excludeSessionStorage`
 Exclude user browser support of session storage
 
-## `excludeIndexedDB
+## `excludeIndexedDB`
 Exclude user browser support of IndexedDB
 
-## `excludeAddBehavior
+## `excludeAddBehavior`
 Exclude IE specific 'AddBehavior' method detection
 
-## `excludeOpenDatabase
+## `excludeOpenDatabase`
 Exclude user browser support of OpenDatabase
 
-## `excludeCpuClass
+## `excludeCpuClass`
 Exclude detection of CPU class
 
-## `excludePlatform
+## `excludePlatform`
 Exclude detection of OS platform
 
 ## `excludeDoNotTrack`
