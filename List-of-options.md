@@ -51,10 +51,10 @@ Specifies an array of user-defined fonts to increase font fingerprint entropy
 ## `excludeUserAgent`
 User agent should not take part in FP calculation (https://developer.mozilla.org/en-US/docs/Web/API/NavigatorID/userAgent)
 
-## excludeLanguage`
+## `excludeLanguage`
 Exclude browser language (https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/language)
     
-## excludeColorDepth`
+## `excludeColorDepth`
 
 Exclude color depth (https://developer.mozilla.org/en-US/docs/Web/API/Screen/colorDepth)
 
