@@ -22,7 +22,6 @@ A list of options, and their descriptions, are listed below:
         excludePlatform: true,
         excludeDoNotTrack: true,
         excludeCanvas: true,
-        excludeAudioFP: true,
         excludeWebGL: true,
         excludeAdBlock: true,
         excludeHasLiedLanguages: true,
@@ -38,6 +37,7 @@ A list of options, and their descriptions, are listed below:
         excludeHardwareConcurrency: true,
         excludeWebGLVendorAndRenderer: true,
         excludeDeviceMemory: true,
+        excludeAudioFP: true,
     }
 
 ## `swfContainerId`
@@ -92,9 +92,6 @@ Exclude is DoNotTrack set
 ## `excludeCanvas`
 Skip canvas fingerprinting entirely (you will most likely not need to set this to true)
 
-## `excludeAudioFP`
-Skip audio fingerprinting 
-
 ## `excludeWebGL`
 Skip WebGL fingerprinting
 
@@ -139,3 +136,6 @@ Skip detection of the graphic driver via WebGL API
 
 ## `excludeDeviceMemory`
 Skip device memory detection
+
+## `excludeAudioFP`
+Skip audio fingerprinting 
