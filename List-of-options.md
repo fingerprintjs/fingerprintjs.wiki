@@ -137,5 +137,5 @@ Skip detection of the graphic driver via WebGL API
 ## `excludeDeviceMemory`
 Skip device memory detection
 
-## `excludeAudioFP`
+## `excludeAudio`
 Skip audio fingerprinting 
