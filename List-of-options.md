@@ -37,7 +37,7 @@ A list of options, and their descriptions, are listed below:
         excludeHardwareConcurrency: true,
         excludeWebGLVendorAndRenderer: true,
         excludeDeviceMemory: true,
-        excludeAudioFP: true,
+        excludeAudio: true,
     }
 
 ## `swfContainerId`
