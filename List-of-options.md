@@ -3,7 +3,6 @@ Fingerprint2's constructor accepts an optional argument used to configure the Fi
 ```js
 new Fingerprint2({swfPath: '/assets/FontList.swf', excludeUserAgent: true})
 ```
-```
 
 ## `swfContainerId`
 Specifies the dom element ID to be used for swf embedding
