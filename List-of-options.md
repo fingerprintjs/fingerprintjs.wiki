@@ -31,8 +31,7 @@ Some browsers randomise plugin order. You can give a list of user agent regexes 
 
 ## `preprocessor`
 
-Function that is called with each component value that may be used to modify component values before computing the fingerprint.
-For example: strip browser version from user agent.
+Function that is called with each component value that may be used to modify component values before computing the fingerprint. For example: strip browser version from user agent.
 
 ```js
 new Fingerprint2({
@@ -53,8 +52,7 @@ new Fingerprint2({
 
 ## `customFunction` 
 
-`customFunction` option concatinates the current keys with the `customFunction` output. The key of the component will be set to `custom`.  
-For example: add ip value to keys
+`customFunction` option concatinates the current keys with the `customFunction` output. The key of the component will be set to `custom`.  For example: add ip value to keys
 
 ``` js
 new Fingerprint2({
@@ -85,11 +83,9 @@ new Fingerprint2({
 
 ## `extendedJsFonts`
 
-By default, JS font detection will only detect up to 65 installed fonts. If you want to improve the font detection,
-you can pass `extendedJsFonts: true` option. This will increase the number of detectable fonts to ~500.
+By default, JS font detection will only detect up to 65 installed fonts. If you want to improve the font detection, you can pass `extendedJsFonts: true` option. This will increase the number of detectable fonts to ~500.
 
-On my machine (MBP 2013 Core i5) + Chrome 46 the default FP process takes about 80-100ms. If you use `extendedJsFonts` option this time will increase up to 2000ms (cold font cache).
-This option can incur even more overhead on mobile Firefox browsers, which is much slower in font detection, so use it with caution on mobile devices.
+On my machine (MBP 2013 Core i5) + Chrome 46 the default FP process takes about 80-100ms. If you use `extendedJsFonts` option this time will increase up to 2000ms (cold font cache). This option can incur even more overhead on mobile Firefox browsers, which is much slower in font detection, so use it with caution on mobile devices.
 
 To speed up fingerprint computation, you can exclude font detection (~ 40ms), canvas fingerprint (~ 10ms),  WebGL fingerprint (~ 35 ms), and Audio fingerprint (~30 ms).
 
@@ -157,8 +153,7 @@ Skip check if user is trying to hide his browser information
 
 ## Flash font enumeration / `excludeJsFonts`
 
-Flash font enumeration is disabled by default. JS code is used by
-default to get the list of available fonts.
+Flash font enumeration is disabled by default. JS code is used by default to get the list of available fonts.
 
 The reason for this  is that Flash will not work in incognito mode.
 
@@ -170,8 +165,7 @@ excludeJsFonts: true
 ```
 option.
 
-To use Flash font enumeration, make sure you have swfobject available.
-If you don't, the library will skip the Flash part entirely.
+To use Flash font enumeration, make sure you have swfobject available. If you don't, the library will skip the Flash part entirely.
 
 ## `excludeFlashFonts`
 When used with `excludeJsFonts: true`, skip font detection with Flash, i.e. skip font detection altogether.
