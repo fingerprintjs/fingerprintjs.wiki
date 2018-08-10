@@ -106,7 +106,10 @@ Exclude screen resolution
 Exclude available screen resolution
 
 ## `excludeTimezoneOffset`
-Excluse user time zone offset
+Exclude user time zone offset
+
+## `excludeTimezone`
+Exclude user time zone
 
 ## `excludeSessionStorage`
 Exclude user browser support of session storage
