@@ -154,6 +154,10 @@ Skip check if user is trying to hide his OS info
 ## `excludeHasLiedBrowser`
 Skip check if user is trying to hide his browser information
 
+## `excludeEnumerateDevices`
+
+Skip `MediaDevices.enumerateDevices` based device list
+
 ## Flash font enumeration / `excludeJsFonts`
 
 Flash font enumeration is disabled by default. JS code is used by default to get the list of available fonts.
