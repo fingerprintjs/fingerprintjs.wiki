@@ -9,7 +9,7 @@ Some options don't change when users use a different browser on the same device,
 <tr><td>colorDepth</td><td>no</td></tr>
 <tr><td>deviceMemory</td><td>no</td></tr>
 <tr><td>pixelRatio</td><td>no</td></tr>
-<tr><td>hardwareConcurrency</td><td>no</td></tr>
+<tr><td>hardwareConcurrency</td><td>no (but not supported by IE)</td></tr>
 <tr><td>screenResolution</td><td>no</td></tr>
 <tr><td>availableScreenResolution</td><td>no</td></tr>
 <tr><td>timezoneOffset</td><td>no</td></tr>
@@ -20,7 +20,7 @@ Some options don't change when users use a different browser on the same device,
 <tr><td>addBehavior</td><td>yes</td></tr>
 <tr><td>openDatabase</td><td>yes</td></tr>
 <tr><td>cpuClass</td><td>no</td></tr>
-<tr><td>platform</td><td>no</td></tr>
+<tr><td>platform</td><td>no (most of the time)</td></tr>
 <tr><td>doNotTrack</td><td>yes</td></tr>
 <tr><td>plugins</td><td>yes</td></tr>
 <tr><td>canvas</td><td>yes in practise</td></tr>
@@ -33,7 +33,7 @@ Some options don't change when users use a different browser on the same device,
 <tr><td>hasLiedBrowser</td><td>no</td></tr>
 <tr><td>touchSupport</td><td>no</td></tr>
 <tr><td>customEntropyFunction</td><td>-</td></tr>
-<tr><td>fonts</td><td>no (most of the time)</td></tr>
+<tr><td>fonts</td><td>yes (most of the time)</td></tr>
 <tr><td>audio</td><td>?</td></tr>
 <tr><td>enumerateDevices</td><td>?</td></tr>
 </table>
