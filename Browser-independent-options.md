@@ -13,7 +13,7 @@ Some options don't change when users use a different browser on the same device,
 <tr><td>screenResolution</td><td>no</td></tr>
 <tr><td>availableScreenResolution</td><td>no</td></tr>
 <tr><td>timezoneOffset</td><td>no</td></tr>
-<tr><td>timezone</td><td>no</td></tr>
+<tr><td>timezone</td><td>yes</td></tr>
 <tr><td>sessionStorage</td><td>yes</td></tr>
 <tr><td>localStorage</td><td>yes</td></tr>
 <tr><td>indexedDb</td><td>yes</td></tr>
@@ -25,7 +25,7 @@ Some options don't change when users use a different browser on the same device,
 <tr><td>plugins</td><td>yes</td></tr>
 <tr><td>canvas</td><td>yes in practise</td></tr>
 <tr><td>webgl</td><td>yes in practise</td></tr>
-<tr><td>webglVendorAndRenderer</td><td>no (?)</td></tr>
+<tr><td>webglVendorAndRenderer</td><td>yes</td></tr>
 <tr><td>adBlock</td><td>yes</td></tr>
 <tr><td>hasLiedLanguages</td><td>no</td></tr>
 <tr><td>hasLiedResolution</td><td>no</td></tr>
@@ -34,6 +34,6 @@ Some options don't change when users use a different browser on the same device,
 <tr><td>touchSupport</td><td>no</td></tr>
 <tr><td>customEntropyFunction</td><td>-</td></tr>
 <tr><td>fonts</td><td>no (most of the time)</td></tr>
-<tr><td>audio</td><td>?</td></tr>
+<tr><td>audio</td><td>yes</td></tr>
 <tr><td>enumerateDevices</td><td>?</td></tr>
 </table>
