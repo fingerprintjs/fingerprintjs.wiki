@@ -5,7 +5,7 @@ Some options don't change when users use a different browser on the same device,
 <tr><th>Option</th><th>Browser dependent</th></tr>
 </thead>
 <tr><td>userAgent</td><td>yes</td></tr>
-<tr><td>language</td><td>no</td></tr>
+<tr><td>language</td><td>yes</td></tr>
 <tr><td>colorDepth</td><td>no</td></tr>
 <tr><td>deviceMemory</td><td>no</td></tr>
 <tr><td>pixelRatio</td><td>no</td></tr>
