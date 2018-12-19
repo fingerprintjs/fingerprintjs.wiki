@@ -33,7 +33,7 @@ Some options don't change when users use a different browser on the same device,
 <tr><td>hasLiedBrowser</td><td>no</td></tr>
 <tr><td>touchSupport</td><td>no</td></tr>
 <tr><td>customEntropyFunction</td><td>-</td></tr>
-<tr><td>fonts</td><td>yes</td></tr>
+<tr><td>fonts</td><td>no (most of the time)</td></tr>
 <tr><td>audio</td><td>yes</td></tr>
 <tr><td>enumerateDevices</td><td>?</td></tr>
 </table>
