@@ -35,5 +35,5 @@ Some options don't change when users use a different browser on the same device,
 <tr><td>customEntropyFunction</td><td>-</td></tr>
 <tr><td>fonts</td><td>yes (most of the time)</td></tr>
 <tr><td>audio</td><td>yes</td></tr>
-<tr><td>enumerateDevices</td><td>? - see <a href="https://github.com/Valve/fingerprintjs2/issues/498">#498</a></td></tr>
+<tr><td>enumerateDevices</td><td>? - see <a href="https://github.com/Valve/fingerprintjs2/issues/498#issuecomment-560849869">#498</a></td></tr>
 </table>
