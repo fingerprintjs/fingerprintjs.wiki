@@ -1,6 +1,6 @@
 Some components don't change when users use a different browser on the same device, making device fingerprinting possible. This is our current understanding of what components are browser independent. Feel free to correct.
 
-See also: [List of options that stay stable on browser refresh](https://github.com/Valve/fingerprintjs2/wiki/Stable-options)
+See also: [List of components that stay stable on browser refresh](https://github.com/Valve/fingerprintjs2/wiki/Stable-components)
 
 ----
 
