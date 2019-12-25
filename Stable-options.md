@@ -34,6 +34,6 @@ Some options change every time you refresh the page (are "unstable"). This is ou
 <tr><td>touchSupport</td><td>yes</td></tr>
 <tr><td>customEntropyFunction</td><td>-</td></tr>
 <tr><td>fonts</td><td>yes (most of the time)</td></tr>
-<tr><td>audio</td><td>maybe [not](https://github.com/Valve/fingerprintjs2/issues/509#issue-542341939)</td></tr>
-<tr><td>enumerateDevices</td><td>probably not on Windows - see <a href="https://github.com/Valve/fingerprintjs2/issues/498#issuecomment-560849869">#498</a></td></tr>
+<tr><td>audio</td><td>yes (maybe <a href="https://github.com/Valve/fingerprintjs2/issues/509#issue-542341939">not always</a>?)</td></tr>
+<tr><td>enumerateDevices</td><td><a href="https://github.com/Valve/fingerprintjs2/issues/498#issuecomment-560849869">probably not on Windows</a></td></tr>
 </table>
