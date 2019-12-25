@@ -2,6 +2,8 @@ Some options don't change when users use a different browser on the same device,
 
 See also: [List of options that stay stable on browser refresh](https://github.com/Valve/fingerprintjs2/wiki/Stable-options)
 
+----
+
 <table>
 <thead>
 <tr><th>Option</th><th>Browser dependent</th></tr>
