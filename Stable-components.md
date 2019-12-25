@@ -1,4 +1,4 @@
-Some options change every time you refresh the page (are "unstable"). This is our current understanding of what components are unstable. Feel free to correct.
+Some components change every time you refresh the page (are "unstable"). This is our current understanding of what components are unstable. Feel free to correct.
 
 See also: [List of options that are browser independent](https://github.com/Valve/fingerprintjs2/wiki/Browser-independent-options)
 
@@ -6,7 +6,7 @@ See also: [List of options that are browser independent](https://github.com/Valv
 
 <table>
 <thead>
-<tr><th>Option</th><th>Stable</th></tr>
+<tr><th>Component</th><th>Stable</th></tr>
 </thead>
 <tr><td>userAgent</td><td>yes</td></tr>
 <tr><td>language</td><td>yes</td></tr>
