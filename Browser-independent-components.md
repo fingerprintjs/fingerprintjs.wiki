@@ -1,4 +1,4 @@
-Some options don't change when users use a different browser on the same device, making device fingerprinting possible. This is our current understanding of what components are browser independent. Feel free to correct.
+Some components don't change when users use a different browser on the same device, making device fingerprinting possible. This is our current understanding of what components are browser independent. Feel free to correct.
 
 See also: [List of options that stay stable on browser refresh](https://github.com/Valve/fingerprintjs2/wiki/Stable-options)
 
@@ -6,7 +6,7 @@ See also: [List of options that stay stable on browser refresh](https://github.c
 
 <table>
 <thead>
-<tr><th>Option</th><th>Browser dependent</th></tr>
+<tr><th>Components</th><th>Browser dependent</th></tr>
 </thead>
 <tr><td>userAgent</td><td>yes</td></tr>
 <tr><td>language</td><td>no (most of the time)</td></tr>
