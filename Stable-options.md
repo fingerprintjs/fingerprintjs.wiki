@@ -1,5 +1,9 @@
 Some options change every time you refresh the page (are "unstable"). This is our current understanding of what components are unstable. Feel free to correct.
 
+See also: [List of options that are browser independent](https://github.com/Valve/fingerprintjs2/wiki/Browser-independent-options)
+
+----
+
 <table>
 <thead>
 <tr><th>Option</th><th>Stable</th></tr>
