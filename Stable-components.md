@@ -27,8 +27,8 @@ See also: [List of components that are browser independent](https://github.com/V
 <tr><td>platform</td><td>yes</td></tr>
 <tr><td>doNotTrack</td><td>yes</td></tr>
 <tr><td>plugins</td><td>yes (?)</td></tr>
-<tr><td>canvas</td><td>no (for some browsers)</td></tr>
-<tr><td>webgl</td><td>no (for some browsers)</td></tr>
+<tr><td>canvas</td><td>yes (most of the time)</td></tr>
+<tr><td>webgl</td><td>yes (most of the time)</td></tr>
 <tr><td>webglVendorAndRenderer</td><td>yes</td></tr>
 <tr><td>adBlock</td><td>yes (but may be timing dependent)</td></tr>
 <tr><td>hasLiedLanguages</td><td>yes</td></tr>
