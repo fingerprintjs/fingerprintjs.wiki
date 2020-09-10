@@ -39,5 +39,5 @@ See also: [List of components that are browser independent](https://github.com/V
 <tr><td>customEntropyFunction</td><td>-</td></tr>
 <tr><td>fonts</td><td>yes (most of the time)</td></tr>
 <tr><td>audio</td><td>yes (?)</td></tr>
-<tr><td>enumerateDevices</td><td><a href="https://github.com/Valve/fingerprintjs2/issues/498#issuecomment-560849869">probably not on Windows</a></td></tr>
+<tr><td>enumerateDevices</td><td>no (<a href="https://github.com/Valve/fingerprintjs2/issues/375">#375</a>, <a href="https://github.com/Valve/fingerprintjs2/issues/498#issuecomment-560849869">#498</a>)</td></tr>
 </table>
